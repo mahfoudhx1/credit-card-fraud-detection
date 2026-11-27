@@ -12,7 +12,7 @@ The goal is to make it easier to identify unusual transaction activity and under
 - Identifies patterns that may indicate fraudulent activity.
 - Compares two machine learning models: Logistic Regression and Random Forest.
 - Evaluates model performance using different metrics.
-- Provides a simple web interface where users can upload transaction files and view predictions. can i do just these ?
+- Provides a simple web interface where users can upload transaction files and view predictions.
 
 IF YOU  Want to test the fraud detection model,I've included a sample test file in the repository:
 data/test_transactions.csv
